@@ -1,0 +1,5 @@
+Human-Segmentation-Dataset-master/Ground_Truth/
+Human-Segmentation-Dataset-master/Training_Images/
+Human-Segmentation-Dataset-master/__pycache__/
+Human-Segmentation-Dataset-master/*.pyc
+Human-Segmentation-Dataset-master/.ipynb_checkpoints/
